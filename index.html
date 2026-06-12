@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mood Mirror</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Mood Mirror</h1>
+    <div class="buttons">
+      <div class="buttons">
+  <button class="btn happy" onclick="setMood('happy')">Happy</button>
+  <button class="btn sad" onclick="setMood('sad')">Sad</button>
+  <button class="btn angry" onclick="setMood('angry')">Angry</button>
+  <button class="btn tired" onclick="setMood('tired')">Tired</button>
+  <button class="btn excited" onclick="setMood('excited')">Excited</button>
+</div>
+
+    </div>
+    <div class="quote-box">
+      <h2 id="mood-title">How are you feeling today?</h2>
+      <p id="quote-text" class="fade show">Select a mood to see a quote!</p>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

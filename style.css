@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  transition: background-color 0.5s ease;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  max-width: 500px;
+  padding: 2rem;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Add this class to all buttons */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem; /* Adds space between buttons */
+  margin-top: 1rem;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  background-color: #f0f0f0;
+  color: #333;
+  border: none; /* No border */
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn.happy:hover {
+  background-color: #FFF9C4;
+  transform: scale(1.05);
+}
+
+.btn.sad:hover {
+  background-color: #B3E5FC;
+  transform: scale(1.05);
+}
+
+.btn.angry:hover {
+  background-color: #FFCDD2;
+  transform: scale(1.05);
+}
+
+.btn.tired:hover {
+  background-color: #E0E0E0;
+  transform: scale(1.05);
+}
+
+.btn.excited:hover {
+  background-color: #E1BEE7;
+  transform: scale(1.05);
+}
+
+
+.quote-box {
+  margin-top: 2rem;
+}
+
+#quote-text {
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+.fade {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.fade.show {
+  opacity: 1;
+}
